@@ -1,0 +1,5 @@
+point =(90,70,50)
+colors =("red","black","blue")
+single=(6,)
+empty =()
+print(point[2])
