@@ -1,0 +1,12 @@
+Students={
+ 101:{
+"Name":"Vishnu",
+"CGPA":8.9
+},
+ 102:{
+"Name":"Ravi",
+"CGPA":8.5
+}
+ }
+print(Students[101]["Name"])
+print(Students[102]["CGPA"])
