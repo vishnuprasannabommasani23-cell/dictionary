@@ -1,0 +1,26 @@
+mport java.util.*;
+public class prime
+{
+  public static void main(String arg[])
+  {
+    int i,n,counter,j;
+    Scanner Scanner=new Scanner(System.in);
+    System.out.print("enter the n value:");
+    n=Scanner.nextInt();
+    System.out.print("prime number between 1to n number");
+    for(j=2;j<=n;j++){
+      counter=0;
+      for(i=1;i<=j;i++){
+        if(j%i==0){
+          counter++;
+        }
+      }
+      if(counter==2){
+        System.out.print(j+"  ");
+      }
+
+
+    }
+    
+      }
+}

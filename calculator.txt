@@ -1,0 +1,47 @@
+Python 3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+>>> name = input
+>>> name = input()
+jubeda
+>>> age=input
+>>> age=input()
+20
+>>> city=input()
+kakinada
+>>> print("My name is :",name)
+My name is : jubeda
+>>> print("My name is :",name,"I am :", age,"I am from :",city)
+My name is : jubeda I am : 20 I am from : kakinada
+>>> name = input()
+vishnu
+>>> age=input()
+21
+>>> city=input()
+mtm
+>>> print("My name is :",name,"I am :", age,"I am from :",city)
+My name is : vishnu I am : 21 I am from : mtm
+>>> print(f" my name is {
+... num=int(input())
+...       
+SyntaxError: f-string: expecting '!', or ':', or '}'
+>>> num=int(input())
+...       
+20
+>>> num2=int(input())
+...       
+30
+>>> print("the sum is:",num+num2)
+...       
+the sum is: 50
+>>> print("the difference is:",num-num2)
+...       
+the difference is: -10
+>>> print("the product is:",num*num2)
+...       
+the product is: 600
+>>> print("the quotient is:" num%num2)
+...       
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+>>> print("the quotient is:", num%num2)
+...       
+the quotient is: 20
